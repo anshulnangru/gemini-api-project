@@ -4,18 +4,18 @@ from google import genai
 
 st.title("Gemini Chat")
 
-# Get API key - Replace with your actual API key for local testing
-api_key = "AIzaSyBXcTYcx8rZOrft9SZjYtU_mOaB1K2vhY0"  # Paste your Gemini API key here
+
+api_key = "AIzaSyBXcTYcx8rZOrft9SZjYtU_mOaB1K2vhY0"  
 
 
 
-# Initialize client
+
 client = genai.Client(api_key=api_key)
 
-# Input
+
 user_input = st.text_input("Enter your message:")
 
-# Generate button
+
 if st.button("Send"):
     if user_input:
         with st.spinner("Generating..."):
