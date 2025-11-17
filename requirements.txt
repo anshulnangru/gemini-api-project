@@ -1,3 +1,4 @@
 streamlit
 os
 google
+gunicorn==23.0.0
